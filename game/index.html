@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Tactics — hold the lantern causeway</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='6' width='14' height='20' rx='3' fill='%23f2b04a'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff3d0'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #071a21;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background: radial-gradient(120% 120% at 50% 30%, #12303c 0%, #071a21 72%);
+  }
+  canvas {
+    display: block; width: min(100vw, calc(100vh * 16 / 9));
+    height: auto; aspect-ratio: 16 / 9; cursor: pointer;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="tidebound" width="1280" height="720" tabindex="0"
+    aria-label="Tidebound Tactics, a turn-based tactics game. Five keepers hold a lantern causeway against creatures from the tide. Click a keeper, move on blue tiles, attack enemies framed in red after reading the damage forecast, then end the turn. Keyboard: arrows move the cursor, Enter confirms, Tab cycles keepers, Q ability, E end turn, H help."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
