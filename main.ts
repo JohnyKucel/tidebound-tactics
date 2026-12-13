@@ -10,6 +10,9 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// A clean run writes game/, screenshots/ and dossier.json into the output
+// directory and prints nothing; any refusal is reported on stderr, one
+// reason per line, with exit code 1 (see refusalReport below).
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
